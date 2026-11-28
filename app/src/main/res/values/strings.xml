@@ -1,0 +1,222 @@
+<resources>
+    <string name="app_name">NovaTV</string>
+    <string name="launcher_subtitle">TV Box Home</string>
+    <string name="section_favorites">Aplikasi Favorit</string>
+    <string name="section_all_apps">Semua Aplikasi</string>
+    <string name="favorites_hint">Tekan lama OK / Enter pada ikon aplikasi untuk tambah atau hapus favorit</string>
+    <string name="favorites_empty_title">Belum ada aplikasi favorit</string>
+    <string name="favorites_empty_desc">Arahkan ke aplikasi di bagian Semua Aplikasi, lalu tekan &amp; tahan OK / Enter (atau tekan Menu) untuk menyematkannya di sini.</string>
+    <string name="all_apps_empty">Tidak ada aplikasi terinstal yang ditemukan.</string>
+    <string name="apps_count_format">%1$d Aplikasi</string>
+    <string name="apps_breakdown_format">%1$d Total • %2$d Sideload</string>
+    <string name="cd_settings_button">Pengaturan Launcher</string>
+    <string name="cd_brand_logo">Logo NovaTV</string>
+    <string name="cd_wallpaper">Wallpaper latar belakang TV</string>
+    <string name="cd_app_icon">Ikon aplikasi %1$s</string>
+    <string name="cd_favorite_badge">Aplikasi favorit</string>
+
+    <string name="badge_sideload">Sideload</string>
+    <string name="badge_tv">TV</string>
+
+    <string name="toast_added_favorite">%1$s ditambahkan ke Favorit</string>
+    <string name="toast_removed_favorite">%1$s dihapus dari Favorit</string>
+    <string name="toast_launch_failed">Tidak dapat membuka %1$s</string>
+    <string name="toast_wallpaper_updated">Wallpaper berhasil diperbarui</string>
+    <string name="toast_wallpaper_error">Gagal memuat gambar dari galeri</string>
+
+    <string name="settings_title">Pengaturan NovaTV</string>
+    <string name="settings_subtitle">Kustomisasi tampilan dan konfigurasi TV Box Launcher</string>
+    <string name="settings_wallpaper_section">Pilih Wallpaper</string>
+    <string name="settings_pick_gallery">Pilih Gambar dari Galeri Lokal</string>
+    <string name="settings_clock_24h">Format Jam 24 Jam</string>
+    <string name="settings_set_default_home">Jadikan Launcher Utama (Home)</string>
+    <string name="settings_system_settings">Buka Pengaturan Sistem Android</string>
+    <string name="settings_close">Tutup</string>
+
+    <string name="wallpaper_aurora">Aurora Borealis</string>
+    <string name="wallpaper_nebula">Cosmic Nebula</string>
+    <string name="wallpaper_obsidian">Obsidian Slate</string>
+    <string name="wallpaper_ocean">Midnight Ocean</string>
+    <string name="wallpaper_ember">Crimson Ember</string>
+    <string name="wallpaper_emerald">Emerald Pine</string>
+    <string name="wallpaper_custom">Galeri Lokal</string>
+
+    <string name="action_open_app">Buka Aplikasi</string>
+    <string name="action_add_favorite">Tambah ke Favorit</string>
+    <string name="action_remove_favorite">Hapus dari Favorit</string>
+    <string name="action_app_info">Info Aplikasi</string>
+    <string name="action_cancel">Batal</string>
+
+    <string name="cd_voice_search">Pencarian Suara</string>
+    <string name="cd_clear_search">Hapus filter pencarian</string>
+    <string name="voice_search_button">Cari Suara</string>
+    <string name="voice_search_title">Pencarian Suara &amp; Konten</string>
+    <string name="voice_listening">Mendengarkan… Ucapkan nama aplikasi atau konten</string>
+    <string name="voice_ready">Tekan mikrofon atau ketik untuk mencari aplikasi &amp; konten</string>
+    <string name="voice_hint_query">Ketik atau ucapkan nama aplikasi (mis. "Buka YouTube")</string>
+    <string name="voice_listen_again">Bicara Lagi</string>
+    <string name="voice_apply_filter">Filter Beranda</string>
+    <string name="voice_permission_denied">Izin mikrofon diperlukan untuk pencarian suara. Anda tetap dapat mengetik di kolom pencarian.</string>
+    <string name="voice_unavailable">Pengenalan suara tidak tersedia di perangkat ini. Gunakan pencarian teks.</string>
+    <string name="voice_no_match">Suara tidak dikenali, silakan coba lagi.</string>
+    <string name="voice_error_generic">Gagal mendengarkan (%1$d). Coba tekan Bicara Lagi.</string>
+    <string name="voice_launching_app">Membuka %1$s…</string>
+    <string name="voice_search_content_title">Cari konten "%1$s"</string>
+    <string name="voice_search_content_subtitle">Putar atau cari di aplikasi media &amp; browser TV</string>
+    <string name="voice_content_no_handler">Tidak ada aplikasi pemutar atau browser untuk menangani "%1$s"</string>
+    <string name="active_filter_format">Filter: "%1$s"</string>
+    <string name="clear_filter">Reset</string>
+
+    <string name="category_all">Semua</string>
+    <string name="category_media">Media</string>
+    <string name="category_games">Game</string>
+    <string name="category_utilities">Utilitas</string>
+    <string name="category_other">Lainnya</string>
+    <string name="all_apps_empty_filtered">Tidak ada aplikasi pada kategori atau pencarian ini.</string>
+
+    <string name="cd_weather_widget">Informasi cuaca lokal</string>
+    <string name="weather_temp_format">%1$d°C</string>
+    <string name="weather_permission_title">Cuaca</string>
+    <string name="weather_permission_subtitle">Izinkan lokasi</string>
+    <string name="weather_loading">Memuat cuaca…</string>
+    <string name="weather_unavailable">Cuaca tidak tersedia</string>
+    <string name="weather_location_unavailable">Lokasi tidak ditemukan</string>
+    <string name="weather_condition_clear_day">Cerah</string>
+    <string name="weather_condition_clear_night">Cerah Malam</string>
+    <string name="weather_condition_partly_cloudy">Cerah Berawan</string>
+    <string name="weather_condition_cloudy">Berawan</string>
+    <string name="weather_condition_fog">Berkabut</string>
+    <string name="weather_condition_drizzle">Gerimis</string>
+    <string name="weather_condition_rain">Hujan</string>
+    <string name="weather_condition_heavy_rain">Hujan Lebat</string>
+    <string name="weather_condition_snow">Bersalju</string>
+    <string name="weather_condition_storm">Badai Petir</string>
+
+    <!-- TV Hub Tiles -->
+    <string name="hub_adzan_title">Waktu Adzan</string>
+    <string name="hub_tv_title">TV Live</string>
+    <string name="hub_tv_subtitle">Nasional, Mekkah &amp; Madinah</string>
+    <string name="hub_football_title">Sepak Bola Live</string>
+    <string name="hub_football_subtitle">Skor &amp; Siaran Langsung</string>
+    <string name="hub_playstore_title">Play Store</string>
+    <string name="hub_playstore_subtitle">Aplikasi &amp; Game TV</string>
+
+    <!-- Adzan & Kalender Hijriyah -->
+    <string name="adzan_dialog_title">Jadwal Sholat &amp; Kalender Hijriyah</string>
+    <string name="adzan_next_format">Menuju %1$s • %2$s</string>
+    <string name="adzan_fajr">Subuh</string>
+    <string name="adzan_sunrise">Terbit</string>
+    <string name="adzan_dhuhr">Dzuhur</string>
+    <string name="adzan_asr">Ashar</string>
+    <string name="adzan_maghrib">Maghrib</string>
+    <string name="adzan_isha">Isya</string>
+    <string name="adzan_method_label">Metode Perhitungan</string>
+    <string name="adzan_method_kemenag">Kemenag RI</string>
+    <string name="adzan_method_makkah">Umm al-Qura (Mekkah)</string>
+    <string name="adzan_method_mwl">Muslim World League</string>
+    <string name="adzan_alert_toggle">Notifikasi &amp; Suara Saat Adzan</string>
+    <string name="adzan_alert_banner">Telah masuk waktu %1$s (%2$s)</string>
+    <string name="adzan_loading">Memuat jadwal sholat…</string>
+    <string name="adzan_ayyamul_bidh">Hari Puasa Sunnah Ayyamul Bidh</string>
+    <string name="adzan_source_location">Lokasi: %1$s</string>
+    <string name="adzan_refresh">Perbarui Jadwal</string>
+
+    <!-- Live TV Nasional & Haramain -->
+    <string name="tv_dialog_title">TV Nasional &amp; Mekkah / Madinah</string>
+    <string name="tv_tab_all">Semua</string>
+    <string name="tv_tab_haramain">Mekkah &amp; Madinah</string>
+    <string name="tv_tab_nasional">TV Nasional</string>
+    <string name="tv_loading_channels">Memuat daftar siaran langsung…</string>
+    <string name="tv_channels_error">Gagal memuat daftar IPTV publik. Coba muat ulang.</string>
+    <string name="tv_retry">Muat Ulang</string>
+    <string name="tv_live_badge">LIVE</string>
+    <string name="tv_player_buffering">Menghubungkan siaran langsung…</string>
+    <string name="tv_player_error">Siaran stream tidak merespons. Gunakan tombol di bawah untuk pemutar alternatif.</string>
+    <string name="tv_open_fallback">Buka di YouTube / Browser</string>
+    <string name="tv_player_back_hint">Tekan BACK untuk kembali • OK untuk kontrol</string>
+
+    <!-- Sepak Bola Live -->
+    <string name="football_dialog_title">Pertandingan Sepak Bola Live</string>
+    <string name="football_league_all">Semua Liga</string>
+    <string name="football_league_epl">Premier League</string>
+    <string name="football_league_laliga">La Liga</string>
+    <string name="football_league_ucl">Champions League</string>
+    <string name="football_league_seriea">Serie A</string>
+    <string name="football_loading">Memuat jadwal &amp; skor live…</string>
+    <string name="football_empty">Belum ada pertandingan terjadwal hari ini pada liga ini.</string>
+    <string name="football_error">Gagal mengambil jadwal bola. Periksa koneksi internet.</string>
+    <string name="football_watch_live">Tonton Live Streaming</string>
+
+    <!-- Play Store -->
+    <string name="playstore_not_installed">Google Play Store tidak terpasang, membuka versi web…</string>
+
+    <!-- Live Wallpaper & Screensaver -->
+    <string name="wallpaper_live_aurora">Live Aurora Waves</string>
+    <string name="wallpaper_live_cosmos">Live Cosmic Starfield</string>
+    <string name="wallpaper_live_haramain">Live Geometric Gold</string>
+    <string name="wallpaper_live_wave">Live Ocean Sine</string>
+    <string name="settings_live_wallpaper_system">Pilih Live Wallpaper Sistem</string>
+    <string name="settings_screensaver_section">Screensaver TV Box</string>
+    <string name="settings_screensaver_timer">Timer Otomatis Screensaver</string>
+    <string name="settings_screensaver_preview">Preview Screensaver Sekarang</string>
+    <string name="settings_screensaver_system">Pengaturan Screensaver Sistem (Daydream)</string>
+    <string name="screensaver_off">Mati</string>
+    <string name="screensaver_1m">1 Menit</string>
+    <string name="screensaver_3m">3 Menit</string>
+    <string name="screensaver_5m">5 Menit</string>
+    <string name="screensaver_10m">10 Menit</string>
+    <string name="screensaver_dream_label">NovaTV Ambient Screensaver</string>
+    <string name="screensaver_wake_hint">Tekan tombol remote mana saja untuk kembali</string>
+
+    <!-- Parental Control & PIN Protection -->
+    <string name="parental_title">Kontrol Orang Tua (PIN)</string>
+    <string name="parental_subtitle">Kunci kategori aplikasi dan sembunyikan konten dewasa</string>
+    <string name="parental_status_locked">Terkunci</string>
+    <string name="parental_status_unlocked">Terbuka</string>
+    <string name="parental_status_off">Nonaktif</string>
+    <string name="parental_enable_toggle">Aktifkan Perlindungan PIN</string>
+    <string name="parental_hide_mature_toggle">Sembunyikan Aplikasi &amp; Konten Dewasa (18+)</string>
+    <string name="parental_hide_mature_desc">Menyembunyikan aplikasi dewasa atau yang ditandai dari grid, favorit &amp; pencarian</string>
+    <string name="parental_locked_categories_section">Kunci Kategori Aplikasi</string>
+    <string name="parental_change_pin">Ubah PIN (4 Digit)</string>
+    <string name="parental_unlock_session">Buka Kunci Sementara (Sesi Ini)</string>
+    <string name="parental_relock_now">Kunci Kembali Sekarang</string>
+    <string name="parental_unlocked_toast">Kontrol Orang Tua dibuka sementara untuk sesi ini</string>
+    <string name="parental_relocked_toast">Kontrol Orang Tua dikunci kembali</string>
+    <string name="parental_pin_saved_toast">PIN Kontrol Orang Tua berhasil disimpan</string>
+
+    <string name="pin_title_create">Buat PIN Baru (4 Digit)</string>
+    <string name="pin_title_confirm">Konfirmasi PIN Baru</string>
+    <string name="pin_title_verify">Masukkan PIN Orang Tua</string>
+    <string name="pin_title_unlock_app">Aplikasi Terkunci: %1$s</string>
+    <string name="pin_subtitle_create">Gunakan tombol angka atau D-Pad untuk mengatur PIN 4 digit</string>
+    <string name="pin_subtitle_confirm">Masukkan kembali 4 digit PIN yang sama untuk konfirmasi</string>
+    <string name="pin_subtitle_verify">Masukkan 4 digit PIN untuk mengakses fitur yang dilindungi</string>
+    <string name="pin_error_wrong">PIN salah. Silakan coba lagi.</string>
+    <string name="pin_error_mismatch">Konfirmasi PIN tidak cocok. Ulangi pembuatan PIN.</string>
+    <string name="pin_key_clear">Hapus</string>
+    <string name="pin_key_backspace">⌫</string>
+
+    <string name="action_hide_mature">Sembunyikan (Konten Dewasa)</string>
+    <string name="action_unhide_mature">Tampilkan Kembali di Grid</string>
+    <string name="toast_app_hidden">%1$s disembunyikan dari grid aplikasi</string>
+    <string name="toast_app_unhidden">%1$s ditampilkan kembali di grid</string>
+    <string name="cd_locked_badge">Kategori terkunci PIN</string>
+    <string name="cd_parental_status">Status Kontrol Orang Tua</string>
+
+    <!-- All Apps Sort Menu -->
+    <string name="cd_sort_apps">Menu urutkan semua aplikasi</string>
+    <string name="cd_selected_sort">Urutan terpilih</string>
+    <string name="sort_button_prefix">Urutkan: %1$s</string>
+    <string name="sort_menu_title">Urutkan Semua Aplikasi</string>
+    <string name="sort_menu_subtitle">Pilih urutan grid aplikasi untuk navigasi remote lebih cepat</string>
+    <string name="sort_alphabetical">Abjad (A–Z)</string>
+    <string name="sort_alphabetical_desc">Urutkan berdasarkan nama aplikasi dari A hingga Z</string>
+    <string name="sort_most_used">Paling Sering Digunakan</string>
+    <string name="sort_most_used_desc">Aplikasi yang paling sering Anda buka tampil paling atas</string>
+    <string name="sort_install_date">Tanggal Instalasi</string>
+    <string name="sort_install_date_desc">Aplikasi yang paling baru diinstal tampil lebih dulu</string>
+    <string name="toast_sort_changed">Urutan aplikasi: %1$s</string>
+    <string name="toast_location_synced">Cuaca, jam &amp; tanggal disesuaikan ke %1$s (%2$s)</string>
+    <string name="toast_location_synced_tz">Jam &amp; tanggal disesuaikan ke zona waktu %1$s</string>
+</resources>

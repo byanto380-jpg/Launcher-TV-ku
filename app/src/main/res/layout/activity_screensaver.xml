@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/screensaver_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/tv_bg_deep"
+    android:keepScreenOn="true">
+
+    <com.example.ui.LiveWallpaperView
+        android:id="@+id/screensaver_live_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#4D040711" />
+
+    <LinearLayout
+        android:id="@+id/screensaver_floating_box"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="32dp">
+
+        <TextView
+            android:id="@+id/tv_saver_clock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-light"
+            android:fontFeatureSettings="tnum"
+            android:letterSpacing="0.03"
+            android:textColor="@color/tv_text_primary"
+            android:textSize="78sp"
+            android:textStyle="bold"
+            tools:text="20:45:12" />
+
+        <TextView
+            android:id="@+id/tv_saver_dates"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/tv_accent_cyan"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            tools:text="Jum, 27 Nov 2026 • 17 Jumadil Akhir 1448 H" />
+
+        <TextView
+            android:id="@+id/tv_saver_info"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_badge_pill"
+            android:paddingHorizontal="18dp"
+            android:paddingVertical="7dp"
+            android:textColor="@color/tv_text_primary"
+            android:textSize="15sp"
+            tools:text="Menuju Maghrib • 01:12:40" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="26dp"
+        android:text="@string/screensaver_wake_hint"
+        android:textColor="@color/tv_text_secondary"
+        android:textSize="13sp" />
+
+</FrameLayout>
